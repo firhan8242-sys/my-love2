@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For you, my love</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="petals"></canvas>
+<section id="lock">
+  <h1>For you, my love</h1>
+  <button id="finger" aria-label="Hold to unlock">
+    <svg viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+      <path d="M28 76Q22 62 24 45C27 17 73 17 76 45V55"/><path d="M36 82Q30 66 32 47C34 28 66 28 68 47Q68 68 72 76"/>
+      <path d="M46 85Q38 68 40 48C42 37 58 37 60 48Q59 72 66 83"/><path d="M50 49Q48 70 56 87"/></g></svg>
+  </button>
+  <p id="hint">Press and hold your finger ♥</p>
+</section>
+<div id="flash"></div>
+<main hidden>
+  <section><div class="roses">🌹🌹🌹🌹🌹</div><h2>Happy anniversary, my love</h2><div id="count"></div></section>
+  <section><h2>For you</h2><p id="message"></p></section>
+  <section><h2>Our moments</h2><div id="photos"></div></section>
+  <section><h2>Our story</h2><div id="story"></div></section>
+  <section><h2>Open it slowly</h2>
+    <button id="envelope" aria-label="Open the letter"><span>♥</span></button><p id="letter" hidden></p></section>
+  <section><h2 class="big">I love you,<br>my love.</h2><p id="ending"></p></section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
